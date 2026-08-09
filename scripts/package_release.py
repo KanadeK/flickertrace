@@ -279,7 +279,7 @@ def main() -> int:
                 f"flickertrace-v{version}-example/input/{truth.name}",
                 timestamp,
             )
-            for path in sorted(report.iterdir()):
+            for path in sorted(report.iterdir(), key=lambda item: item.name):
                 add_file(
                     archive,
                     path,

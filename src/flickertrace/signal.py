@@ -84,8 +84,10 @@ def _quadratic_peak(frequencies: FloatArray, amplitudes: FloatArray, index: int)
 def _estimate_frequency(values: FloatArray, sample_rate_hz: float, min_hz: float) -> float:
     centered = values - np.mean(values)
     windowed = centered * np.hanning(len(centered))
-    amplitudes = np.abs(np.fft.rfft(windowed))
-    frequencies = np.fft.rfftfreq(len(centered), d=1 / sample_rate_hz)
+    amplitudes: FloatArray = np.asarray(np.abs(np.fft.rfft(windowed)), dtype=np.float64)
+    frequencies: FloatArray = np.asarray(
+        np.fft.rfftfreq(len(centered), d=1 / sample_rate_hz), dtype=np.float64
+    )
     valid = frequencies >= min_hz
     if not np.any(valid):
         return 0.0
@@ -156,8 +158,13 @@ def analyze_signal(
     detrended = samples - (slope * x_axis + intercept)
     normalized = detrended / max(mean_luma, 1e-12)
     window = np.hanning(len(normalized))
-    amplitudes = 2 * np.abs(np.fft.rfft(normalized * window)) / max(float(np.sum(window)), 1e-12)
-    frequencies = np.fft.rfftfreq(len(normalized), d=1 / sample_rate_hz)
+    amplitudes: FloatArray = np.asarray(
+        2 * np.abs(np.fft.rfft(normalized * window)) / max(float(np.sum(window)), 1e-12),
+        dtype=np.float64,
+    )
+    frequencies: FloatArray = np.asarray(
+        np.fft.rfftfreq(len(normalized), d=1 / sample_rate_hz), dtype=np.float64
+    )
 
     valid = (frequencies >= min_hz) & (frequencies <= sample_rate_hz / 2)
     if not np.any(valid):
