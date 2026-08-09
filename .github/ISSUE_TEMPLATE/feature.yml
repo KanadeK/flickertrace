@@ -1,0 +1,23 @@
+name: Feature proposal
+description: Propose a bounded, evidence-backed capability
+title: "[feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Proposed input, output, and acceptance command
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Aliasing, calibration, privacy, and safety limits
+    validations:
+      required: true

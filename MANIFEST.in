@@ -1,0 +1,14 @@
+include CHANGELOG.md
+include CITATION.cff
+include CODE_OF_CONDUCT.md
+include CONTRIBUTING.md
+include LICENSE
+include README.md
+include SECURITY.md
+recursive-include docs *.md *.svg
+include examples/README.md
+include examples/alias-310hz-at-240fps.csv
+include examples/alias-310hz-at-240fps.csv.truth.json
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include .github *.md *.yml

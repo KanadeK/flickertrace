@@ -1,0 +1,12 @@
+{
+  "drift_hz": 0.0,
+  "duration_s": 3.0,
+  "expected_observed_alias_hz": 70.0,
+  "generator": "flickertrace",
+  "modulation_percent": 35.0,
+  "noise_percent": 1.0,
+  "sample_rate_hz": 240.0,
+  "schema_version": "1.0",
+  "seed": 20260808,
+  "source_frequency_hz": 310.0
+}

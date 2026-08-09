@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If FlickerTrace supports your work, cite the software release and record the exact version."
+title: "FlickerTrace"
+type: software
+version: 0.1.0
+date-released: 2026-08-08
+authors:
+  - family-names: "KanadeK"
+repository-code: "https://github.com/KanadeK/flickertrace"
+license: MIT

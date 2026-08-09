@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">FlickerTrace</title>
+  <desc id="desc">A 310 hertz source folds to a 70 hertz observed camera peak, with an evidence report showing the alias family.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07110c"/><stop offset="1" stop-color="#193522"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#294336" opacity=".6"><path d="M60 90H1140M60 170H1140M60 250H1140M60 330H1140M60 410H1140"/><path d="M160 52V465M360 52V465M560 52V465M760 52V465M960 52V465"/></g>
+  <text x="64" y="78" fill="#b5f36b" font-family="ui-monospace,monospace" font-size="18" letter-spacing="4">FLICKERTRACE / CAMERA EVIDENCE</text>
+  <text x="64" y="150" fill="#eaf4ed" font-family="system-ui,sans-serif" font-weight="750" font-size="62" letter-spacing="-3">Sampled light.</text>
+  <text x="64" y="214" fill="#eaf4ed" font-family="system-ui,sans-serif" font-weight="750" font-size="62" letter-spacing="-3">No false certainty.</text>
+  <text x="67" y="262" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="19">310 Hz source · 240 FPS capture · 70 Hz observed alias</text>
+  <g transform="translate(66 305)"><rect width="484" height="135" rx="14" fill="#102019" stroke="#294336"/><path d="M18 70 C38 24 58 116 78 70 S118 24 138 70 178 116 198 70 238 24 258 70 298 116 318 70 358 24 378 70 418 116 438 70 458 40 470 62" stroke="#b5f36b" stroke-width="4" fill="none" filter="url(#glow)"/><text x="18" y="122" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="14">CAMERA-LUMA TRACE</text></g>
+  <g transform="translate(590 78)"><rect width="550" height="362" rx="18" fill="#102019" stroke="#294336"/><text x="28" y="46" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="14">OBSERVED PEAK</text><text x="28" y="100" fill="#eaf4ed" font-family="system-ui,sans-serif" font-weight="750" font-size="48">70.00 Hz</text><text x="310" y="46" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="14">CONFIDENCE</text><text x="310" y="92" fill="#b5f36b" font-family="system-ui,sans-serif" font-weight="700" font-size="30">HIGH</text><path d="M28 138H522" stroke="#294336"/><text x="28" y="176" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="14">ALIAS FAMILY</text><g font-family="ui-monospace,monospace" font-size="20"><text x="28" y="216" fill="#75d8ff">70 Hz</text><text x="150" y="216" fill="#75d8ff">170 Hz</text><text x="292" y="216" fill="#b5f36b">310 Hz</text><text x="430" y="216" fill="#75d8ff">410 Hz</text></g><path d="M28 244H522" stroke="#294336"/><text x="28" y="282" fill="#9bb0a2" font-family="ui-monospace,monospace" font-size="14">EVIDENCE</text><text x="28" y="318" fill="#eaf4ed" font-family="ui-monospace,monospace" font-size="17">HTML · JSON · TRACE · SPECTRUM · SHA-256</text><circle cx="500" cy="316" r="9" fill="#b5f36b" filter="url(#glow)"/></g>
+</svg>
