@@ -3,6 +3,16 @@
 All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-08-09
+
+### Fixed
+
+- Canonicalize wheel entry order, modes, timestamps, UTF-8 newlines, and `RECORD` hashes.
+- Canonicalize sdist text payloads in addition to tar and gzip metadata.
+- Emit simulator truth sidecars and comparison output with explicit LF newlines on every platform.
+- Add direct idempotence tests for Windows/Linux wheel and sdist normalization.
+- Upgrade official GitHub Actions to their current Node.js runtime generations.
+
 ## [0.1.0] - 2026-08-08
 
 ### Added
@@ -13,4 +23,5 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Report comparison gates and seeded synthetic-data generator.
 - Cross-platform tests, strict quality gate, deterministic release packaging, and bilingual docs.
 
+[0.1.1]: https://github.com/KanadeK/flickertrace/releases/tag/v0.1.1
 [0.1.0]: https://github.com/KanadeK/flickertrace/releases/tag/v0.1.0

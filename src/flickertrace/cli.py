@@ -146,7 +146,7 @@ def _run_compare(args: argparse.Namespace) -> int:
         if args.output.exists():
             raise ReportError("comparison output already exists")
         args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(rendered, encoding="utf-8")
+        args.output.write_text(rendered, encoding="utf-8", newline="\n")
     print(rendered, end="")
     return 0 if result["ok"] else EXIT_REGRESSION
 

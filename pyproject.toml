@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flickertrace"
-version = "0.1.0"
+version = "0.1.1"
 description = "Alias-aware light flicker screening from phone slow-motion video and luminance CSV"
 readme = "README.md"
 requires-python = ">=3.10"

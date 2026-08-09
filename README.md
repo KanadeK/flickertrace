@@ -51,14 +51,14 @@ that checked feature combination and search date.
 - Script-free offline HTML, machine-readable JSON, raw trace CSV, spectrum CSV, and `SHA256SUMS`.
 - Baseline/candidate comparison with CI-friendly exit codes and transparent thresholds.
 - Seeded simulator that produces both a CSV and a ground-truth sidecar.
-- Windows, macOS, and Linux CI; wheel/sdist packaging; deterministic example bundle; CodeQL.
+- Windows, macOS, and Linux CI; byte-reproducible wheel/sdist/example archives; CodeQL.
 
 ## Quick start
 
 Install the release wheel with `pipx`:
 
 ```bash
-pipx install https://github.com/KanadeK/flickertrace/releases/download/v0.1.0/flickertrace-0.1.0-py3-none-any.whl
+pipx install https://github.com/KanadeK/flickertrace/releases/download/v0.1.1/flickertrace-0.1.1-py3-none-any.whl
 flickertrace doctor
 ```
 

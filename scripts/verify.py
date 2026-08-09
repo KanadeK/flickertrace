@@ -124,6 +124,8 @@ def deterministic_report_check() -> None:
 
 def package_checks() -> None:
     with tempfile.TemporaryDirectory(prefix="flickertrace-build-") as temporary_name:
+        config = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        version = config["project"]["version"]
         output = Path(temporary_name) / "dist"
         run([str(PYTHON), "-m", "build", "--outdir", str(output)])
         artifacts = sorted(output.iterdir())
@@ -136,7 +138,11 @@ def package_checks() -> None:
             if len(metadata_names) != 1:
                 raise RuntimeError("wheel metadata is missing or ambiguous")
             metadata = archive.read(metadata_names[0]).decode("utf-8")
-            for expected in ("Name: flickertrace", "Version: 0.1.0", "Requires-Dist: numpy"):
+            for expected in (
+                "Name: flickertrace",
+                f"Version: {version}",
+                "Requires-Dist: numpy",
+            ):
                 if expected not in metadata:
                     raise RuntimeError(f"wheel metadata missing: {expected}")
 

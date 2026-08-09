@@ -12,6 +12,7 @@ def test_cli_simulate_analyze_verify_compare(tmp_path: Path, capsys: object) -> 
     csv_path = tmp_path / "sample.csv"
     assert main(["simulate", str(csv_path), "--source-hz", "310", "--sample-rate", "240"]) == 0
     assert csv_path.exists()
+    assert b"\r\n" not in csv_path.with_suffix(".csv.truth.json").read_bytes()
 
     report_dir = tmp_path / "report"
     assert main(["analyze", str(csv_path), "-o", str(report_dir), "--json"]) == 0
