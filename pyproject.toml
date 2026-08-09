@@ -47,6 +47,7 @@ dev = [
   "pytest==8.4.1",
   "pytest-cov==6.2.1",
   "ruff==0.12.8",
+  "tomli==2.4.1; python_version < '3.11'",
   "twine==6.1.0",
 ]
 

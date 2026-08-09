@@ -11,6 +11,7 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Canonicalize sdist text payloads in addition to tar and gzip metadata.
 - Emit simulator truth sidecars and comparison output with explicit LF newlines on every platform.
 - Add direct idempotence tests for Windows/Linux wheel and sdist normalization.
+- Keep the release and verification scripts runnable on Python 3.10 via a conditional TOML parser.
 - Upgrade official GitHub Actions to their current Node.js runtime generations.
 
 ## [0.1.0] - 2026-08-08
